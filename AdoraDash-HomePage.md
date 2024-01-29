@@ -7,7 +7,7 @@ AdoraDash is a meticulously crafted SimHub Dashboard tailored for passionate Sim
 The ongoing development stage will see the integration of additional simulators, alongside the periodic delivery of new features.**
 
 ## Documentation and Installation
-You can find the official documentation here: [Documentation table of contents](/doc/TOC.md)
+You can find the official documentation here: [Documentation table of contents](https://github.com/Butzy79/adora-dash/blob/main/doc/TOC.md)
 
 ## Discord Community
 Join the vibrant AdoraDash community on Discord!
